@@ -1,0 +1,35 @@
+{
+  "name": "automation-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Automation Dashboard - MySQL Edition",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "echo 'No build step required'",
+    "test": "echo 'No tests yet'"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^7.2.0",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "automation",
+    "dashboard",
+    "api",
+    "mysql",
+    "express"
+  ],
+  "author": "Automation Team",
+  "license": "MIT"
+}

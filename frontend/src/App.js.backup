@@ -1,0 +1,37 @@
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Header from './components/Header';
+import Home from './pages/Home';
+import SimpleHome from './pages/SimpleHome';
+import TestHome from './pages/TestHome';
+import DailyStandup from './pages/DailyStandup';
+import RunsTracker from './pages/RunsTracker';
+import AutomationActivities from './pages/AutomationActivities';
+import BacklogItems from './pages/BacklogItems';
+import SPRTracker from './pages/SPRTracker';
+import ImpLinks from './pages/ImpLinks';
+
+function AppContent() {
+  return (
+    <div style={{ minHeight: '100vh', backgroundColor: '#f9fafb' }}>
+      <Header />
+      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '20px' }}>
+        <div style={{ backgroundColor: 'yellow', padding: '20px', margin: '20px 0' }}>
+          <h2>🧪 DIRECT COMPONENT TEST</h2>
+          <p>This should appear below the header if React is working!</p>
+        </div>
+        <SimpleHome />
+      </div>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <Router>
+      <AppContent />
+    </Router>
+  );
+}
+
+export default App;

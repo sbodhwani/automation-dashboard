@@ -1,0 +1,19 @@
+{
+  "name": "automation-dashboard",
+  "version": "1.0.0",
+  "description": "Full-stack automation dashboard with React, Node.js, Express, and MySQL",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run frontend:dev\" \"npm run backend:dev\"",
+    "frontend:dev": "cd frontend && npm start",
+    "backend:dev": "cd backend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["dashboard", "react", "nodejs", "mysql", "automation"],
+  "author": "Automation Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
